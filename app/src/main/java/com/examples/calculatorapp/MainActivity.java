@@ -98,7 +98,8 @@ public class MainActivity extends AppCompatActivity {
         }
 
         if (btnId == R.id.buttonEqual){
-            // if user type = normally without anything in first or second
+            // if user type = normally without anything in first or second then app crashes
+
             second=Integer.parseInt(answer);
             if (oper.isEmpty()){
 
