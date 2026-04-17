@@ -2,4 +2,7 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="calc_bg">#0F172A</color>
+    <color name="calc_numbers">#1E293B</color>
+    <color name="calc_accent">#38BDF8</color>
 </resources>
